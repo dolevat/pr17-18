@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Советская эпоха — Краски детства</title>
+    <style>
+:root {
+    --primary-color: #5c3c24;
+    --accent-color: #c88a56;
+    --bg-color: #fcf9f2;
+    --text-color: #332a24;
+    --card-bg: #ffffff;
+    --border-color: #e6dfd3;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Georgia', serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    padding-bottom: 60px;
+}
+header {
+    background: linear-gradient(rgba(92, 60, 36, 0.9), rgba(92, 60, 36, 0.9)), url('1.png') center/cover no-repeat;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 4px solid var(--accent-color);
+}
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: normal;
+    font-style: italic;
+}
+header p {
+    font-size: 1.1rem;
+    color: #e6dfd3;
+}
+nav {
+    background-color: #4a301c;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+nav a {
+    color: #fcf9f2;
+    text-decoration: none;
+    padding: 14px 20px;
+    font-size: 1rem;
+    transition: background 0.3s, color 0.3s;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+nav a:hover, nav a.active {
+    background-color: var(--accent-color);
+    color: white;
+}
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+h2 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 8px;
+    font-weight: normal;
+}
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+    font-size: 1.1rem;
+}
+.content-block {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    margin-bottom: 30px;
+    border: 1px solid var(--border-color);
+}
+.illustration {
+    text-align: center;
+    margin: 20px 0;
+}
+.illustration img {
+    max-width: 100%;
+    max-height: 450px;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    border: 6px solid white;
+}
+.illustration .caption {
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #665;
+    margin-top: 8px;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+.gallery-card {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+.gallery-card:hover {
+    transform: translateY(-5px);
+}
+.gallery-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 1px solid var(--border-color);
+}
+.gallery-card-info {
+    padding: 15px;
+}
+.gallery-card-title {
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #4a301c;
+    color: #e6dfd3;
+    font-size: 0.9rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    left: 0;
+    border-top: 2px solid var(--accent-color);
+}
+.author-box {
+    background-color: #f5ede0;
+    border-left: 4px solid var(--accent-color);
+    padding: 15px 20px;
+    margin-top: 20px;
+    font-size: 1rem;
+}
+.sources-list {
+    list-style: none;
+}
+.sources-list li {
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--border-color);
+}
+.sources-list a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+.sources-list a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+    <header>
+        <h1>Детство как символ будущего</h1>
+    </header>
+    <nav><a href="index.html">Главная</a><a href="history.html">Истоки и XVIII век</a><a href="golden_age.html">Романтизм и Реализм</a><a href="soviet_art.html" class="active">Советская эпоха</a><a href="gallery.html">Галерея картин</a><a href="about.html">О сайте</a></nav>
+    
+    <div class="container">
+        <div class="content-block">
+            <h2>Искусство после революции</h2>
+            <p>После революции 1917 года и формирования советской власти изобразительное искусство стало использоваться для поддержки новых идей и ценностей. В этот период детство часто воспринималось как символ коллективизма, идеалов социализма и формирования будущего поколения. Дети олицетворяли надежду на будущее страны, её молодость и жизненную энергию. Картины этого и последующих периодов запечатлели само детство, то, каким оно являлось на тот момент.</p>
+            
+            <div class="illustration">
+                <img src="9.png" alt="Спящий ребенок">
+                <div class="caption">К. С. Петров-Водкин — «Спящий ребенок» (1924 г.)</div>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <h2>Новые образы и повседневная жизнь советских детей</h2>
+            <p>В советской живописи 1930-1950-х годов детская тема раскрывается с невероятным теплом и жанровым разнообразием. Художники воспевают простые радости, школьные будни, игры и искренние человеческие переживания.</p>
+            
+            <div class="illustration">
+                <img src="10.png" alt="Портрет Татули">
+                <div class="caption">К. С. Петров-Водкин — «Портрет Татули» / «Девочка с куклой» (1937 г.)</div>
+            </div>
+            
+            <p>Жизнь советских городов, уютные моменты отдыха у автомата с газировкой и послевоенные будни нашли отражение в работах Юрия Пименова и Федора Решетникова.</p>
+            
+            <div class="illustration">
+                <img src="11.png" alt="У киоска с газированной водой">
+                <div class="caption">Ю. И. Пименов — «У киоска с газированной водой» (1940 г.)</div>
+            </div>
+            
+            <p>Особое место занимают диптихи и картины Ф. П. Решетникова, ставшие классикой советского реализма («Прибыл на каникулы», «Опять двойка», «Переэкзаменовка»), а также полные света и воздуха полотна Татьяны Яблонской.</p>
+        </div>
+    </div>
+    
+    <footer>
+         2026 Краски детства.
+    </footer>
+</body>
+</html>

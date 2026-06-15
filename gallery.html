@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Галерея картин — Краски детства</title>
+    
+    <script type="text/javascript" src="highslide/highslide-with-gallery.js"></script>
+    <link rel="stylesheet" type="text/css" href="highslide/highslide.css" />
+
+    <script type="text/javascript">
+        hs.graphicsDir = 'highslide/graphics/';
+        hs.align = 'center';
+        hs.transitions = ['expand', 'crossfade'];
+        hs.outlineType = 'rounded-white';
+        hs.fadeInOut = true;
+        hs.dimmingOpacity = 0.75;
+        hs.showCredits = false;
+
+        hs.addSlideshow({
+            interval: 5000,
+            repeat: false,
+            useControls: true,
+            fixedControls: 'fit',
+            overlayOptions: {
+                opacity: .75,
+                position: 'bottom center',
+                hideOnMouseOut: true
+            }
+        });
+    </script>
+
+    <style>
+:root {
+    --primary-color: #5c3c24;
+    --accent-color: #c88a56;
+    --bg-color: #fcf9f2;
+    --text-color: #332a24;
+    --card-bg: #ffffff;
+    --border-color: #e6dfd3;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Georgia', serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    padding-bottom: 80px; /* Отступ для фиксированного футера */
+}
+header {
+    background: linear-gradient(rgba(92, 60, 36, 0.9), rgba(92, 60, 36, 0.9)), url('1.png') center/cover no-repeat;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 4px solid var(--accent-color);
+}
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: normal;
+    font-style: italic;
+}
+header p {
+    font-size: 1.1rem;
+    color: #e6dfd3;
+}
+nav {
+    background-color: #4a301c;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+nav a {
+    color: #fcf9f2;
+    text-decoration: none;
+    padding: 14px 20px;
+    font-size: 1rem;
+    transition: background 0.3s, color 0.3s;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+nav a:hover, nav a.active {
+    background-color: var(--accent-color);
+    color: white;
+}
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+h2 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 8px;
+    font-weight: normal;
+}
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+    font-size: 1.1rem;
+}
+.content-block {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    margin-bottom: 30px;
+    border: 1px solid var(--border-color);
+}
+.illustration {
+    text-align: center;
+    margin: 20px 0;
+}
+.illustration img {
+    max-width: 100%;
+    max-height: 450px;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    border: 6px solid white;
+}
+.illustration .caption {
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #665;
+    margin-top: 8px;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+.gallery-card {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+.gallery-card:hover {
+    transform: translateY(-5px);
+}
+.gallery-image-wrapper {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border-color);
+}
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.gallery-card-info {
+    padding: 15px;
+}
+.gallery-card-title {
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+.gallery-card-author {
+    font-size: 0.9rem;
+    color: #776e65;
+    font-style: italic;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #4a301c;
+    color: #e6dfd3;
+    font-size: 0.9rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    left: 0;
+    border-top: 2px solid var(--accent-color);
+    z-index: 1000;
+}
+.author-box {
+    background-color: #f5ede0;
+    border-left: 4px solid var(--accent-color);
+    padding: 15px 20px;
+    margin-top: 20px;
+    font-size: 1rem;
+}
+.sources-list {
+    list-style: none;
+}
+.sources-list li {
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--border-color);
+}
+.sources-list a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+.sources-list a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+    <header>
+        <h1>Галерея картин</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="history.html">Истоки и XVIII век</a>
+        <a href="golden_age.html">Романтизм и Реализм</a>
+        <a href="soviet_art.html">Советская эпоха</a>
+        <a href="gallery.html" class="active">Галерея картин</a>
+        <a href="about.html">О сайте</a>
+    </nav>
+    
+    <div class="container">
+        <div class="gallery-grid">
+            
+            <div class="gallery-card">
+                <a class="highslide" href="1.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="1.png" alt="Борис Александрович Николаев — «Впервые по снегу» (1954 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Борис Александрович Николаев — «Впервые по снегу» (1954 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="2.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="2.png" alt="Владимирская икона Божией Матери" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Владимирская икона Божией Матери</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="3.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="3.png" alt="Портрет А.Я. Нарышкиной с детьми Александрой и Татьяной" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Портрет А.Я. Нарышкиной с детьми Александрой и Татьяной</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="4.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="4.png" alt="Иван Вишняков — «Портрет Сарры-Элеоноры Фермор»" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Иван Вишняков — «Портрет Сарры-Элеоноры Фермор»</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="5.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="5.png" alt="И. Ф. Август — «Портрет семьи Салтыковых»" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">И. Ф. Август — «Портрет семьи Салтыковых»</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="6.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="6.png" alt="Мартин Фердинанд Квадаль — «Вертер, рисующий детей»" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Мартин Фердинанд Квадаль — «Вертер, рисующий детей»</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="7.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="7.png" alt="Карл Павлович Брюллов — «Всадница» (1832 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Карл Павлович Брюллов — «Всадница» (1832 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="8.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="8.png" alt="Илья Репин — «Стрекоза» (1884 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Илья Репин — «Стрекоза» (1884 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="9.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="9.png" alt="К. С. Петров-Водкин — «Спящий ребенок» (1924 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">К. С. Петров-Водкин — «Спящий ребенок» (1924 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="10.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="10.png" alt="К. С. Петров-Водкин — «Портрет Татули» (1937 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">К. С. Петров-Водкин — «Портрет Татули» (1937 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="11.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="11.png" alt="Ю. И. Пименов — «У киоска с газированной водой» (1940 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Ю. И. Пименов — «У киоска с газированной водой» (1940 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="12.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="12.png" alt="Ф. П. Решетников — «Достали &quot;языка&quot;» (1945 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Ф. П. Решетников — «Достали "языка"» (1945 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="13.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="13.png" alt="Ф. П. Решетников — «Прибыл на каникулы» (1948 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Ф. П. Решетников — «Прибыл на каникулы» (1948 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="14.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="14.png" alt="Ф. П. Решетников — «Опять двойка» (1952 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Ф. П. Решетников — «Опять двойка» (1952 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="15.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="15.png" alt="Ф. П. Решетников — «Переэкзаменовка» (1954 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Ф. П. Решетников — «Переэкзаменовка» (1954 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="16.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="16.png" alt="Т. Н. Яблонская — «Утро» (1954 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Т. Н. Яблонская — «Утро» (1954 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="17.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="17.png" alt="Т. Н. Яблонская — «Перед стартом» (1947 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Т. Н. Яблонская — «Перед стартом» (1947 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="18.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="18.png" alt="А. Д. Романычев — «Утро» (1972 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">А. Д. Романычев — «Утро» (1972 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="19.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="19.png" alt="Ф. В. Шапаев — «Дети на лугу»" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Ф. В. Шапаев — «Дети на лугу»</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="20.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="20.png" alt="Ф. В. Севастьянов — «Воробушки» (1955 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Ф. В. Севастьянов — «Воробушки» (1955 г.)</div>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <a class="highslide" href="21.png" onclick="return hs.expand(this)">
+                    <div class="gallery-image-wrapper">
+                        <img src="21.png" alt="Г. Е. Шполянский — «Знатоки» (1954 г.)" onerror="this.style.backgroundColor='#e6dfd3';"/>
+                    </div>
+                </a>
+                <div class="gallery-card-info">
+                    <div class="gallery-card-title">Г. Е. Шполянский — «Знатоки» (1954 г.)</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+    <footer>
+        2026 Краски детства.
+    </footer>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Истоки и XVIII век — Краски детства</title>
+    <style>
+:root {
+    --primary-color: #5c3c24;
+    --accent-color: #c88a56;
+    --bg-color: #fcf9f2;
+    --text-color: #332a24;
+    --card-bg: #ffffff;
+    --border-color: #e6dfd3;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Georgia', serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    padding-bottom: 60px;
+}
+header {
+    background: linear-gradient(rgba(92, 60, 36, 0.9), rgba(92, 60, 36, 0.9)), url('1.png') center/cover no-repeat;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 4px solid var(--accent-color);
+}
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: normal;
+    font-style: italic;
+}
+header p {
+    font-size: 1.1rem;
+    color: #e6dfd3;
+}
+nav {
+    background-color: #4a301c;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+nav a {
+    color: #fcf9f2;
+    text-decoration: none;
+    padding: 14px 20px;
+    font-size: 1rem;
+    transition: background 0.3s, color 0.3s;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+nav a:hover, nav a.active {
+    background-color: var(--accent-color);
+    color: white;
+}
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+h2 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 8px;
+    font-weight: normal;
+}
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+    font-size: 1.1rem;
+}
+.content-block {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    margin-bottom: 30px;
+    border: 1px solid var(--border-color);
+}
+.illustration {
+    text-align: center;
+    margin: 20px 0;
+}
+.illustration img {
+    max-width: 100%;
+    max-height: 450px;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    border: 6px solid white;
+}
+.illustration .caption {
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #665;
+    margin-top: 8px;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+.gallery-card {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+.gallery-card:hover {
+    transform: translateY(-5px);
+}
+.gallery-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 1px solid var(--border-color);
+}
+.gallery-card-info {
+    padding: 15px;
+}
+.gallery-card-title {
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #4a301c;
+    color: #e6dfd3;
+    font-size: 0.9rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    left: 0;
+    border-top: 2px solid var(--accent-color);
+}
+.author-box {
+    background-color: #f5ede0;
+    border-left: 4px solid var(--accent-color);
+    padding: 15px 20px;
+    margin-top: 20px;
+    font-size: 1rem;
+}
+.sources-list {
+    list-style: none;
+}
+.sources-list li {
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--border-color);
+}
+.sources-list a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+.sources-list a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+    <header>
+        <h1>От Средневековья к Просвещению</h1>
+    </header>
+    <nav><a href="index.html">Главная</a><a href="history.html" class="active">Истоки и XVIII век</a><a href="golden_age.html">Романтизм и Реализм</a><a href="soviet_art.html">Советская эпоха</a><a href="gallery.html">Галерея картин</a><a href="about.html">О сайте</a></nav>
+    
+    <div class="container">
+        <div class="content-block">
+            <h2>Искусство и восприятие детства в Средневековье</h2>
+            <p>Средневековое искусство, ориентированное главным образом на религиозные темы, представило ряд икон с изображением младенцев, таких как Владимирская Богоматерь и Богоматерь Великая Панагия. Иконописцы не стремились передать суть детства; их задача заключалась в создании образа, соответствующего христианской концепции. Поэтому персонажи икон выглядят вне временных рамок: дети не демонстрируют характерных черт юности.</p>
+            
+            <div class="illustration">
+                <img src="2.png" alt="Владимирская икона Божией Матери">
+                <div class="caption">Владимирская икона Божией Матери</div>
+            </div>
+            
+            <p>История Руси до XVIII века была в значительной степени безличной; судьба человека определялась с момента его рождения, что существенно ограничивало возможность отклонений. Дети наследовали социальный статус, уровень богатства и образования своих родителей. Тем не менее, в живописи начали проявляться новые черты: художники стали интересоваться реальными, индивидуальными лицами — в первую очередь важными «персонами». Именно отсюда происходит термин «парсуна» — портрет лично значимой фигуры, не относящейся к святым. Портретов детей в этом жанре немного, один из примеров — «Портрет Нарышкина с детьми», где девочки изображены как «уменьшенные» взрослые, лишенные детских черт, но одетые в знак достатка.</p>
+            
+            <div class="illustration">
+                <img src="3.png" alt="Портрет Нарышкиной с детьми">
+                <div class="caption">Портрет А.Я. Нарышкиной с детьми Александрой и Татьяной</div>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <h2>Открытие уникальности детства во второй половине XVIII века</h2>
+            <p>В первой половине XVIII века развивается новая светская культура, и русский художник начинает учиться у иностранных мастеров. Портреты этого периода все еще сохраняют статичность парсуны. Цвета плоские и непередаваемые, с недостаточной градацией. Например, картина «Портрет Сарры-Элеоноры Фермор» отражает попытку художника Ивана Вишнякова показать ребенка в реалистичном свете. Пропорции тела и выражение лица касаются самого ребенка, но, одетый как взрослый, он пытается выглядеть старше. Детали лица, такие как глаза и ручки, принадлежат именно ребенку, а не карлику, каким дети изображались ранее.</p>
+            
+            <div class="illustration">
+                <img src="4.png" alt="Портрет Сарры-Элеоноры Фермор">
+                <div class="caption">И. Вишняков — Портрет Сарры-Элеоноры Фермор</div>
+            </div>
+            
+            <p>Во второй половине XVIII века происходит подлинное открытие детства: его этапов, манер и речи. Детство начинает осознаваться как уникальный период в жизни, включающий младенчество, детство, подростковый возраст и юность. На картине «Портрет семьи Салтыковых» И. Ф. Августа ребенок становится более значимой фигурой. Он не просто наследует социальные привилегии, но и должен развивать качества, соответствующие статусу семьи. Увеличивается интерес к воспитанию; начинает формироваться представление о том, что детям необходимо уделять особое внимание и обучение.</p>
+            
+            <div class="illustration">
+                <img src="5.png" alt="Портрет семьи Салтыковых">
+                <div class="caption">И. Ф. Август — Портрет семьи Салтыковых</div>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <h2>Эпоха сентиментализма и изменение акцентов в искусстве</h2>
+            <p>В конце века наступает эпоха сентиментализма, когда в культуре и живописи акцент смещается на мир чувств. Возникает культ семьи, дружбы и природы. В картине «Вертер, рисующий детей» (М.Ф. Квадаль) ребенок одет соответственно своему возрасту. Художник старается передать чувства детей: на лицах маленькой девочки и ее брата видны эмоции. Девочка уже устала от позирования и с любопытством смотрит в сторону, а мальчик выражает напряжение от длительного сидения в одной позе.</p>
+            
+            <div class="illustration">
+                <img src="6.png" alt="Вертер, рисующий детей">
+                <div class="caption">М. Ф. Квадаль — Вертер, рисующий детей</div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+         2026 Краски детства.
+    </footer>
+</body>
+</html>

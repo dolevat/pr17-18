@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>О проекте — Краски детства</title>
+    <style>
+:root {
+    --primary-color: #5c3c24;
+    --accent-color: #c88a56;
+    --bg-color: #fcf9f2;
+    --text-color: #332a24;
+    --card-bg: #ffffff;
+    --border-color: #e6dfd3;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Georgia', serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    padding-bottom: 80px; /* Отступ снизу, чтобы фиксированный футер не перекрывал контент */
+}
+header {
+    background: linear-gradient(rgba(92, 60, 36, 0.9), rgba(92, 60, 36, 0.9)), url('1.png') center/cover no-repeat;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 4px solid var(--accent-color);
+}
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: normal;
+    font-style: italic;
+}
+header p {
+    font-size: 1.1rem;
+    color: #e6dfd3;
+}
+nav {
+    background-color: #4a301c;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+nav a {
+    color: #fcf9f2;
+    text-decoration: none;
+    padding: 14px 20px;
+    font-size: 1rem;
+    transition: background 0.3s, color 0.3s;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+nav a:hover, nav a.active {
+    background-color: var(--accent-color);
+    color: white;
+}
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+h2 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 8px;
+    font-weight: normal;
+}
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+    font-size: 1.1rem;
+}
+.content-block {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    margin-bottom: 30px;
+    border: 1px solid var(--border-color);
+}
+.author-box {
+    background-color: #f5ede0;
+    border-left: 4px solid var(--accent-color);
+    padding: 15px 20px;
+    margin-top: 20px;
+    font-size: 1rem;
+    border-radius: 0 4px 4px 0;
+}
+.sources-list {
+    list-style: none;
+}
+.sources-list li {
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--border-color);
+}
+.sources-list a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+.sources-list a:hover {
+    text-decoration: underline;
+}
+/* Стили для карты */
+.map-wrapper {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    margin-top: 20px;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 4px solid white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+.map-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+/* Исправленные стили для футера */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #4a301c;
+    color: #e6dfd3;
+    font-size: 0.9rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    left: 0;
+    border-top: 2px solid var(--accent-color);
+    z-index: 1000;
+}
+</style>
+</head>
+<body>
+    <header>
+        <h1>О сайте</h1>
+    </header>
+    <nav><a href="index.html">Главная</a><a href="history.html">Истоки и XVIII век</a><a href="golden_age.html">Романтизм и Реализм</a><a href="soviet_art.html">Советская эпоха</a><a href="gallery.html">Галерея картин</a><a href="about.html" class="active">О сайте</a></nav>
+    
+    <div class="container">
+        <div class="content-block">
+            <h2>Информация об авторе</h2>
+            <div class="author-box">
+                <strong>Выполнила:</strong> Чернышова Арина. Данный сайт создан на основе проекта по изобразительному искусству, который был создан для Орловской ДШИ<br>
+            </div>
+            <p style="margin-top: 20px;"><strong>Учебное заведение:</strong> МУНИЦИПАЛЬНОЕ АВТОНОМНОЕ УЧРЕЖДЕНИЕ ДОПОЛНИТЕЛЬНОГО ОБРАЗОВАНИЯ ОРЛОВСКАЯ ДЕТСКАЯ ШКОЛА ИСКУССТВ</p>
+        </div>
+
+        <div class="content-block">
+            <h2>Наше учебное заведение</h2>
+            <p><strong>Местоположение ДШИ на карте:</strong></p>
+            <div class="map-wrapper">
+                <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3Ab4fc7a9427bfeb916500003b0235de8d835ffe023fc4cec9999eb0b95f13eef0&amp;source=constructor" frameborder="0"></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <h2>Список использованных источников и литературы</h2>
+            <ul class="sources-list">
+                <li>Образ ребенка в советском изобразительном искусстве // Сайт НИУ ВШЭ URL: <a href="https://hsedesign.ru/project/6a1b7593312a4302a19c5acf7d0ab454" target="_blank">hsedesign.ru</a></li>
+                <li>Картина в деталях: portrait Сарры-Элеоноры Фермор // Культура.РФ URL: <a href="https://www.culture.ru/materials/256054/kartina-v-detalyakh-portret-sarry-eleonory-fermor" target="_blank">culture.ru</a></li>
+                <li>Портрет А.Я. Нарышкиной с детьми Александрой и Татьяной // Третьяковская галерея URL: <a href="https://my.tretyakov.ru/app/masterpiece/20812" target="_blank">my.tretyakov.ru</a></li>
+                <li>Квадаль Мартин Фердинанд Картины художника // URL: <a href="https://petroart.ru/art/k/kvadal/art1.php" target="_blank">petroart.ru</a></li>
+                <li>Владимирская икона Божией Матери // URL: <a href="https://monasterium.ru/monastyri/svjatiny/ikona-bozhiey-materi-vladimirskaya-s-predstoyashchimi-zadonskiy-rozhdestvo-bogoroditskiy-monстyr/" target="_blank">monasterium.ru</a></li>
+                <li>Портрет семьи Салтыковых // Государственный Эрмитаж URL: <a href="https://www.hermitagemuseum.org/digital-collection/38555" target="_blank">hermitagemuseum.org</a></li>
+                <li>Стрекоза. Портрет В. И. Репиной. Государственная Третьяковская галерея // Артхив URL: <a href="https://artchive.ru/ilyarepin/works/588892" target="_blank">artchive.ru</a></li>
+                <li>Всадница. Портрет Джованины и Амацилии Пачини // Третьяковская галерея URL: <a href="https://my.tretyakov.ru/app/masterpiece/8638" target="_blank">my.tretyakov.ru</a></li>
+            </ul>
+        </div>
+    </div>
+    
+    <footer>
+         2026 Краски детства.
+    </footer>
+</body>
+</html>
